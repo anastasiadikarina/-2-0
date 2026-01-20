@@ -8,6 +8,7 @@ void main()
     SetConsoleOutputCP(1251);
 
     float h; // высота
+    return 2;
   /*
 
     float g = 9.8; // ускорение свободного падения
