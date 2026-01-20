@@ -7,7 +7,8 @@ void main()
     SetConsoleCP(1251);
     SetConsoleOutputCP(1251);
 
-    float h; // высота
+    float h;
+    printf('ssss')// высота
   /*
 
     float g = 9.8; // ускорение свободного падения
